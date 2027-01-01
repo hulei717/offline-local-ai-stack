@@ -127,5 +127,3 @@ nssm start OpenWebUI
 - [ ] 尝试提示词工程 / 本地知识库问答
 
 ## 📄 License
-
-MIT<img width="1917" height="984" alt="屏幕截图 2027-01-01 225042" src="https://github.com/user-attachments/assets/d39bb503-6c71-4f01-96c8-9d924acbc1b2" />
