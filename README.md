@@ -5,7 +5,7 @@
 > 在一台迷你主机上，用 Ollama + Open WebUI 搭建一套**纯离线、零成本、手机可访问**的本地大模型服务。
 > 无需公网、无需宽带，数据全程不出局域网。
 
-![架构示意](<img width="1917" height="984" alt="屏幕截图 2027-01-01 225042" src="https://github.com/user-attachments/assets/c81d9f5e-c8fd-4696-abaa-6aca5d016155" />)
+<img width="1917" height="984" alt="屏幕截图 2027-01-01 225042" src="https://github.com/user-attachments/assets/c81d9f5e-c8fd-4696-abaa-6aca5d016155" />
 
 
 ## ✨ 特性
